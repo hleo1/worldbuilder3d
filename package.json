@@ -1,0 +1,9 @@
+{
+  "name": "physics-gestures",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "node proxy.mjs & npx serve . -p 3000",
+    "proxy": "node proxy.mjs"
+  }
+}
